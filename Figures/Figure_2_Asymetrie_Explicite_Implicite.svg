@@ -1,0 +1,104 @@
+<svg viewBox="0 0 860 575" width="860" height="575" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Asymétrie empirique explicite vs implicite">
+  <rect width="860" height="575" fill="#ffffff"/>
+  <text x="20" y="28" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Asymétrie empirique « explicite vs implicite » et paradoxe de l’ancrage (2024–2026)</text>
+  <text x="20" y="46" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569">Plages de performance vérifiées sur texte intégral (échelle normalisée 0–100 % ou 0,00–1,00 pour κ / α ; 34 études)</text>
+
+  <rect x="20" y="56" width="11" height="11" rx="2" fill="#0f766e"/>
+  <text x="36" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#334155">Tâches explicites / cadrées (viables sous contrôle)</text>
+  <rect x="290" y="56" width="11" height="11" rx="2" fill="#b45309"/>
+  <text x="306" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#334155">Zone de tension / paradoxe d’ancrage</text>
+  <rect x="515" y="56" width="11" height="11" rx="2" fill="#b91c1c"/>
+  <text x="531" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#334155">Zone de rupture (implicite, subjectif, auto-audit)</text>
+
+  <line x1="345.0" y1="78" x2="345.0" y2="524" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="345.0" y="540" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#64748b">0 %</text>
+  <line x1="424.0" y1="78" x2="424.0" y2="524" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="424.0" y="540" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#64748b">20 %</text>
+  <line x1="503.0" y1="78" x2="503.0" y2="524" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="503.0" y="540" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#64748b">40 %</text>
+  <line x1="582.0" y1="78" x2="582.0" y2="524" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="582.0" y="540" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#64748b">60 %</text>
+  <line x1="661.0" y1="78" x2="661.0" y2="524" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="661.0" y="540" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#64748b">80 %</text>
+  <line x1="740.0" y1="78" x2="740.0" y2="524" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="740.0" y="540" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#64748b">100 %</text>
+  <text x="542.5" y="556" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#475569">Performance empirique normalisée (exactitude, rappel, fidélité % ou indices κ / α × 100)</text>
+  <text x="22" y="97" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#0f172a">Volet A : Criblage T/R calibré (sensibilité / rappel)</text>
+  <text x="22" y="109" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#64748b">Li 2024 ; Oami 2024 ; Nicolaou 2026 ; Spillias 2026</text>
+  <rect x="680.8" y="92" width="47.4" height="12" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.6"/>
+  <circle cx="680.8" cy="98" r="4" fill="#0f766e"/>
+  <circle cx="728.1" cy="98" r="4" fill="#0f766e"/>
+  <text x="752" y="101" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#0f766e">85–97 %</text>
+  <rect x="16" y="117" width="828" height="34" fill="#f8fafc" rx="2"/>
+  <text x="22" y="131" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#0f172a">Volet A : Extraction de variables factuelles simples</text>
+  <text x="22" y="143" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#64748b">Konet 2024 ; Gartlehner 2025 ; Stewart-Evans 2025</text>
+  <rect x="672.8" y="126" width="67.2" height="12" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.6"/>
+  <circle cx="672.8" cy="132" r="4" fill="#0f766e"/>
+  <circle cx="740.0" cy="132" r="4" fill="#0f766e"/>
+  <text x="752" y="135" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#0f766e">83–100 %</text>
+  <text x="22" y="165" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#0f172a">Volet B : Sentiment manifeste (α / κ)</text>
+  <text x="22" y="177" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#64748b">Bojić 2025 ; Friess 2025 ; Wen 2026</text>
+  <rect x="704.5" y="160" width="35.5" height="12" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.6"/>
+  <circle cx="704.5" cy="166" r="4" fill="#0f766e"/>
+  <circle cx="740.0" cy="166" r="4" fill="#0f766e"/>
+  <text x="752" y="169" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#0f766e">0,91–1,00</text>
+  <rect x="16" y="185" width="828" height="34" fill="#f8fafc" rx="2"/>
+  <text x="22" y="199" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#0f172a">Volet B : Codage déductif décomposé / adaptatif (κ)</text>
+  <text x="22" y="211" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#64748b">Balt 2025 ; Hila 2025 ; He 2026 ; Wen 2026</text>
+  <rect x="586.0" y="194" width="75.0" height="12" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.6"/>
+  <circle cx="586.0" cy="200" r="4" fill="#0f766e"/>
+  <circle cx="661.0" cy="200" r="4" fill="#0f766e"/>
+  <text x="752" y="203" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#0f766e">κ = 0,61–0,80</text>
+  <text x="22" y="233" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#0f172a">Volet B : Fidélité mot à mot des verbatims cités</text>
+  <text x="22" y="245" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#64748b">Bang et al. 2026 (20 % paraphrasés, 9 % hallucinés)</text>
+  <circle cx="613.6" cy="234" r="5.5" fill="#b45309" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="752" y="237" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#b45309">68 % exacts</text>
+  <rect x="16" y="253" width="828" height="34" fill="#f8fafc" rx="2"/>
+  <text x="22" y="267" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#0f172a">Volet A : Justifications réellement étayées (RoB 2)</text>
+  <text x="22" y="279" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#64748b">Liang et al. 2026 (vs 90–100 % exactitude binaire)</text>
+  <rect x="582.0" y="262" width="19.8" height="12" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+  <circle cx="582.0" cy="268" r="4" fill="#b45309"/>
+  <circle cx="601.8" cy="268" r="4" fill="#b45309"/>
+  <text x="752" y="271" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#b45309">60–65 %</text>
+  <text x="22" y="301" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#0f172a">Volet A : Extraction de résultats statistiques (rappel)</text>
+  <text x="22" y="313" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#64748b">Li et al. 2026 (58 articles, 6 méta-analyses)</text>
+  <rect x="427.9" y="296" width="217.3" height="12" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+  <circle cx="427.9" cy="302" r="4" fill="#b45309"/>
+  <circle cx="645.2" cy="302" r="4" fill="#b45309"/>
+  <text x="752" y="305" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#b45309">21–76 %</text>
+  <rect x="16" y="321" width="828" height="34" fill="#f8fafc" rx="2"/>
+  <text x="22" y="335" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#0f172a">Volet B : Codage déductif fin avec sur-généralisation (κ)</text>
+  <text x="22" y="347" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#64748b">Liu &amp; Sun 2025 (malgré Hit rates 78–96 %)</text>
+  <rect x="491.1" y="330" width="35.6" height="12" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+  <circle cx="491.1" cy="336" r="4" fill="#b45309"/>
+  <circle cx="526.7" cy="336" r="4" fill="#b45309"/>
+  <text x="752" y="339" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#b45309">κ = 0,37–0,46</text>
+  <text x="22" y="369" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#0f172a">Volet B : Sarcasme et ironie (α de Krippendorff)</text>
+  <text x="22" y="381" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#64748b">Bojić et al. 2025 (19 200 annotations)</text>
+  <circle cx="443.8" cy="370" r="5.5" fill="#b91c1c" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="752" y="373" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#b91c1c">α = 0,25</text>
+  <rect x="16" y="389" width="828" height="34" fill="#f8fafc" rx="2"/>
+  <text x="22" y="403" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#0f172a">Volet B : Appels implicites / infrapolitiques (SLM, κ)</text>
+  <text x="22" y="415" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#64748b">Witte &amp; Stillman 2026 (0/63 appel ind. unanime)</text>
+  <rect x="345.0" y="398" width="110.6" height="12" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6"/>
+  <circle cx="345.0" cy="404" r="4" fill="#b91c1c"/>
+  <circle cx="455.6" cy="404" r="4" fill="#b91c1c"/>
+  <text x="752" y="407" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#b91c1c">κ = 0,00–0,28</text>
+  <text x="22" y="437" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#0f172a">Volet A : Extraction d’items complexes/subjectifs (rappel)</text>
+  <text x="22" y="449" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#64748b">Stewart-Evans et al. 2025 (revue de la portée)</text>
+  <rect x="380.6" y="432" width="23.7" height="12" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6"/>
+  <circle cx="380.6" cy="438" r="4" fill="#b91c1c"/>
+  <circle cx="404.2" cy="438" r="4" fill="#b91c1c"/>
+  <text x="752" y="441" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#b91c1c">8,8–15,3 %</text>
+  <rect x="16" y="457" width="828" height="34" fill="#f8fafc" rx="2"/>
+  <text x="22" y="471" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#0f172a">Volet A : Auto-vérification d’erreurs injectées par LLM</text>
+  <text x="22" y="483" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#64748b">Stewart-Evans et al. 2025 (2/39 ; 0/10 sources inv.)</text>
+  <circle cx="364.8" cy="472" r="5.5" fill="#b91c1c" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="752" y="475" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#b91c1c">5,1 % (2/39)</text>
+  <text x="22" y="505" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#0f172a">Volet B : Évaluation de preuves d’impact complexes (κ)</text>
+  <text x="22" y="517" font-family="Segoe UI, Arial, sans-serif" font-size="8.2" fill="#64748b">Wen et al. 2026 (ONG Tearfund, 10 exécutions)</text>
+  <rect x="345.0" y="500" width="4.0" height="12" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6"/>
+  <circle cx="345.0" cy="506" r="4" fill="#b91c1c"/>
+  <circle cx="348.9" cy="506" r="4" fill="#b91c1c"/>
+  <text x="752" y="509" font-family="Segoe UI, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#b91c1c">κ ≤ 0,01</text>
+</svg>

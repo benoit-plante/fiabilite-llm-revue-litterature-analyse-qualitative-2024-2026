@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Si vous citez cette étude ou réutilisez son protocole, ses données ou son script, veuillez utiliser la référence ci-dessous."
+type: report
+title: "Évaluer la fiabilité des grands modèles de langage pour la revue de littérature et l'analyse qualitative (2024–2026) : synthèse méthodologique structurée de 34 études empiriques vérifiées sur texte intégral"
+version: "1.0"
+date-released: "2026-12-22"
+license: CC-BY-4.0
+doi: "10.5281/zenodo.25539484"
+url: "https://academie.pollinea.app/recherche/fiabilite-llm-revue-litterature-analyse-qualitative-2024-2026"
+repository-code: "https://github.com/benoit-plante/fiabilite-llm-revue-litterature-analyse-qualitative-2024-2026"
+authors:
+  - family-names: "Plante"
+    given-names: "Benoit"
+    affiliation: "Auteur indépendant ; R&D Pollinea"
+    email: "benoit@benoitplante.com"
+keywords:
+  - "grands modèles de langage"
+  - "revue de littérature"
+  - "analyse qualitative"
+  - "accord inter-codeurs"
+  - "hallucinations bibliographiques"
+  - "modèles locaux à poids ouverts"
+  - "validité méthodologique"
+abstract: >-
+  Synthèse méthodologique structurée de 34 études empiriques (2024–2026) vérifiées à 100 % sur texte intégral
+  évaluant la fiabilité des grands modèles de langage (LLM) pour la revue de littérature (Volet A, n = 17)
+  et l'analyse qualitative (Volet B, n = 17) en sciences humaines et sociales, éducation, gestion, droit et
+  sciences de la santé non cliniques. Collecte reproductible exécutée le 19 décembre 2026 via 13 requêtes
+  sur quatre API publiques (OpenAlex, Crossref, OSF Preprints, HAL ; 580 notices uniques).

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0",
+  "kind": "open_research_article",
+  "slug": "fiabilite-llm-revue-litterature-analyse-qualitative-2024-2026",
+  "version": "1.0",
+  "status": "preprint-technical-report",
+  "peerReviewed": false,
+  "license": "CC BY 4.0",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "doi": "10.5281/zenodo.25539484",
+  "zenodoUrl": "https://zenodo.org/records/25539484",
+  "githubUrl": "https://github.com/benoit-plante/fiabilite-llm-revue-litterature-analyse-qualitative-2024-2026",
+  "pdfUrl": "https://zenodo.org/records/25539484/files/Plante_2026_Fiabilite_LLM_Revue_Litterature_Analyse_Qualitative_v1.0.pdf?download=1",
+  "canonicalUrl": "https://academie.pollinea.app/recherche/fiabilite-llm-revue-litterature-analyse-qualitative-2024-2026",
+  "languages": [
+    "fr"
+  ],
+  "keywords": [
+    "grands modèles de langage",
+    "revue de littérature",
+    "analyse qualitative",
+    "accord inter-codeurs",
+    "hallucinations bibliographiques",
+    "modèles locaux à poids ouverts",
+    "validité méthodologique"
+  ],
+  "authors": [
+    {
+      "name": "Benoit Plante",
+      "affiliation": "Auteur indépendant ; R&D Pollinea",
+      "email": "benoit@benoitplante.com",
+      "orcid": null
+    }
+  ],
+  "citationMeta": {
+    "citation_title": "Évaluer la fiabilité des grands modèles de langage pour la revue de littérature et l'analyse qualitative (2024–2026) : synthèse méthodologique structurée de 34 études empiriques vérifiées sur texte intégral",
+    "citation_author": [
+      "Plante, Benoit"
+    ],
+    "citation_publication_date": "2026/12/22",
+    "citation_technical_report_institution": "Pollinea Académie",
+    "citation_doi": "10.5281/zenodo.25539484",
+    "citation_pdf_url": "https://zenodo.org/records/25539484/files/Plante_2026_Fiabilite_LLM_Revue_Litterature_Analyse_Qualitative_v1.0.pdf?download=1",
+    "citation_language": "fr"
+  }
+}
