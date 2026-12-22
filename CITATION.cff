@@ -6,6 +6,13 @@ version: "1.0"
 date-released: "2026-12-22"
 license: CC-BY-4.0
 doi: "10.5281/zenodo.25539484"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25539484"
+    description: "DOI de la version 1.0 sur Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25539483"
+    description: "DOI conceptuel Zenodo (pointe toujours vers la dernière version)"
 url: "https://academie.pollinea.app/recherche/fiabilite-llm-revue-litterature-analyse-qualitative-2024-2026"
 repository-code: "https://github.com/benoit-plante/fiabilite-llm-revue-litterature-analyse-qualitative-2024-2026"
 authors:

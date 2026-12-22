@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25539483.svg)](https://doi.org/10.5281/zenodo.25539483)
+
 # Évaluer la fiabilité des grands modèles de langage pour la revue de littérature et l'analyse qualitative (2024–2026)
 
 **Synthèse méthodologique structurée de 34 études empiriques vérifiées sur texte intégral en sciences humaines et sociales, éducation, gestion, droit et sciences de la santé non cliniques**
@@ -5,7 +7,8 @@
 * **Auteur :** Benoit Plante (auteur indépendant ; R&D Pollinea)
 * **Date de publication :** 22 décembre 2026 (Version `1.0`)
 * **Statut :** Rapport méthodologique ouvert (non évalué par les pairs dans une revue traditionnelle)
-* **Archive Zenodo (DOI) :** [10.5281/zenodo.25539484](https://doi.org/10.5281/zenodo.25539484) (https://zenodo.org/records/25539484)
+* **Archive Zenodo (DOI toutes versions) :** [10.5281/zenodo.25539483](https://doi.org/10.5281/zenodo.25539483)
+* **Archive Zenodo (DOI version 1.0) :** [10.5281/zenodo.25539484](https://doi.org/10.5281/zenodo.25539484) (https://zenodo.org/records/25539484)
 * **Lecture web :** `https://academie.pollinea.app/recherche/fiabilite-llm-revue-litterature-analyse-qualitative-2024-2026`
 * **Licence :** Creative Commons Attribution 4.0 International (`CC BY 4.0`)
 * **Contact scientifique :** `benoit@benoitplante.com`

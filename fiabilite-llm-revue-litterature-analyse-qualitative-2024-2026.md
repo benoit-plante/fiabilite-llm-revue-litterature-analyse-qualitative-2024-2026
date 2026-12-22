@@ -13,7 +13,8 @@
 | **Version** | `v1.0` |
 | **Date de publication** | 22 décembre 2026 *(collecte API réalisée le 19 décembre 2026)* |
 | **Licence** | Creative Commons Attribution 4.0 International (**CC BY 4.0**) |
-| **DOI Zenodo** | `10.5281/zenodo.25539484` (https://doi.org/10.5281/zenodo.25539484) |
+| **DOI Zenodo (v1.0)** | `10.5281/zenodo.25539484` (https://doi.org/10.5281/zenodo.25539484) |
+| **DOI conceptuel (toutes versions)** | `10.5281/zenodo.25539483` (https://doi.org/10.5281/zenodo.25539483) |
 | **URL de lecture web** | `https://academie.pollinea.app/recherche/fiabilite-llm-revue-litterature-analyse-qualitative-2024-2026` |
 | **Dépôt ouvert GitHub** | https://github.com/benoit-plante/fiabilite-llm-revue-litterature-analyse-qualitative-2024-2026 |
 | **Langue** | Français |
@@ -306,7 +307,7 @@ Trois chantiers prioritaires ressortent de cet état des connaissances : (1) con
 ### Comment citer cet article
 
 **Format APA 7 :**
-Plante, B. (2026). *Évaluer la fiabilité des grands modèles de langage pour la revue de littérature et l'analyse qualitative (2024–2026) : synthèse méthodologique structurée de 34 études empiriques vérifiées sur texte intégral* (Version 1.0) [Rapport méthodologique ouvert]. Pollinea Académie ; Zenodo. https://doi.org/10.5281/zenodo.25539484
+Plante, B. (2026). *Évaluer la fiabilité des grands modèles de langage pour la revue de littérature et l'analyse qualitative (2024–2026) : synthèse méthodologique structurée de 34 études empiriques vérifiées sur texte intégral* (Version 1.0) [Rapport méthodologique ouvert]. Pollinea Académie ; Zenodo. https://doi.org/10.5281/zenodo.25539484 *(DOI conceptuel toutes versions : https://doi.org/10.5281/zenodo.25539483)*
 
 **Entrée BibTeX :**
 ```bibtex
